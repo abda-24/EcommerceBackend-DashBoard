@@ -1,0 +1,26 @@
+[
+  {
+    "ShortName": "Express",
+    "Description": "Fastest delivery for urgent orders",
+    "DeliveryTime": "1-2 Days",
+    "Price": 10
+  },
+  {
+    "ShortName": "Standard",
+    "Description": "Affordable delivery within a few days",
+    "DeliveryTime": "2-5 Days",
+    "Price": 5
+  },
+  {
+    "ShortName": "Economy",
+    "Description": "Cheapest option for non-urgent orders",
+    "DeliveryTime": "5-10 Days",
+    "Price": 2
+  },
+  {
+    "ShortName": "FreeShipping",
+    "Description": "Free delivery for qualifying orders",
+    "DeliveryTime": "7-14 Days",
+    "Price": 0
+  }
+]

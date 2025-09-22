@@ -1,0 +1,82 @@
+[
+  {
+    "Name": "Slim Fit Blue Jeans",
+    "Description": "Premium slim-fit denim jeans, ghost mannequin style, standing naturally, perfect for casual outfits.",
+    "Price": 799,
+    "PictureUrl": "images/products/1.png",
+    "TypeId": 1,
+    "BrandId": 1
+  },
+  {
+    "Name": "Black Regular Fit Jeans",
+    "Description": "Classic black regular-fit jeans with clean finish, suitable for everyday wear.",
+    "Price": 749,
+    "PictureUrl": "images/products/2.png",
+    "TypeId": 1,
+    "BrandId": 1
+  },
+  {
+    "Name": "Ripped Skinny Jeans",
+    "Description": "Trendy ripped skinny jeans, washed look, ghost mannequin style, streetwear vibe.",
+    "Price": 899,
+    "PictureUrl": "images/products/3.png",
+    "TypeId": 1,
+    "BrandId": 2
+  },
+  {
+    "Name": "Beige Chinos",
+    "Description": "Stylish beige chinos, slim-fit, made from soft cotton fabric, perfect semi-formal look.",
+    "Price": 699,
+    "PictureUrl": "images/products/4.png",
+    "TypeId": 1,
+    "BrandId": 2
+  },
+  {
+    "Name": "Dark Blue Cargo Pants",
+    "Description": "Durable cargo pants with multiple pockets, dark navy color, perfect for casual outdoor style.",
+    "Price": 849,
+    "PictureUrl": "images/products/5.png",
+    "TypeId": 1,
+    "BrandId": 3
+  },
+  {
+    "Name": "White Cotton T-Shirt",
+    "Description": "Classic plain white t-shirt, 100% cotton, ghost mannequin style, wardrobe essential.",
+    "Price": 299,
+    "PictureUrl": "images/products/6.png",
+    "TypeId": 2,
+    "BrandId": 4
+  },
+  {
+    "Name": "Black Oversized Hoodie",
+    "Description": "Premium oversized black hoodie, minimalistic design, perfect for casual streetwear.",
+    "Price": 499,
+    "PictureUrl": "images/products/7.png",
+    "TypeId": 3,
+    "BrandId": 4
+  },
+  {
+    "Name": "Denim Jacket",
+    "Description": "Classic blue denim jacket, timeless design, ghost mannequin style, ideal for layering.",
+    "Price": 999,
+    "PictureUrl": "images/products/8.png",
+    "TypeId": 4,
+    "BrandId": 5
+  },
+  {
+    "Name": "Grey Sweatpants",
+    "Description": "Comfortable grey sweatpants, slim jogger fit, perfect for lounging or casual outings.",
+    "Price": 399,
+    "PictureUrl": "images/products/9.png",
+    "TypeId": 1,
+    "BrandId": 5
+  },
+  {
+    "Name": "Dark Green Joggers",
+    "Description": "Sporty dark green jogger pants with elastic cuffs and adjustable waistband.",
+    "Price": 429,
+    "PictureUrl": "images/products/10.png",
+    "TypeId": 1,
+    "BrandId": 5
+  }
+]
